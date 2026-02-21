@@ -1,0 +1,11 @@
+{
+    "items": [
+        {
+            "tipo": "Libro",
+            "titulo": "el principito",
+            "autor": "Autor",
+            "genero": "romance",
+            "rating": 10.0
+        }
+    ]
+}
